@@ -39,7 +39,7 @@ from app.models import AIUsageLog, Invoice, InvoiceClassification
 # --------------------------------------------------------------------------------------
 
 CONFIDENCE_THRESHOLD = 0.70
-DEFAULT_MODEL = os.getenv("AI_MODEL", "claude-haiku-5-5")
+DEFAULT_MODEL = os.getenv("AI_MODEL", "claude-haiku-4-5-20251001")
 DEFAULT_TIMEOUT_SECONDS = float(os.getenv("AI_TIMEOUT_SECONDS", "10"))
 DEFAULT_MAX_TOKENS = int(os.getenv("AI_MAX_TOKENS", "400"))
 FALLBACK_MODEL = "deterministic-keywords-v1"

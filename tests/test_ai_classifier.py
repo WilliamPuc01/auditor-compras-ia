@@ -205,15 +205,15 @@ def test_anthropic_adapter_maps_usage_and_errors(monkeypatch):
 
     from app.ai.classifier import AnthropicLLMClient
 
-    client = AnthropicLLMClient(api_key="sk-test", model="claude-haiku-5-5", timeout_seconds=1)
+    client = AnthropicLLMClient(api_key="sk-test", model="claude-haiku-4-5-20251001", timeout_seconds=1)
     fake_msg = SimpleNamespace(
         content=[SimpleNamespace(type="text", text=valid_json("telecom", 0.88))],
         usage=SimpleNamespace(input_tokens=210, output_tokens=55),
-        model="claude-haiku-5-5",
+        model="claude-haiku-4-5-20251001",
     )
     monkeypatch.setattr(client._client.messages, "create", lambda **kw: fake_msg)
     resp = client.complete("sys", "user")
-    assert (resp.prompt_tokens, resp.completion_tokens, resp.model) == (210, 55, "claude-haiku-5-5")
+    assert (resp.prompt_tokens, resp.completion_tokens, resp.model) == (210, 55, "claude-haiku-4-5-20251001")
     assert parse_llm_output(resp.text).category == "telecom"
 
     def _timeout(**kw):
