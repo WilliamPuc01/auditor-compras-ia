@@ -1,0 +1,13 @@
+﻿organization_id;cnpj_fornecedor;fornecedor;categoria;qtd_faturas;total_faturado;ticket_medio;primeira_fatura;ultima_fatura;qtd_alertas;economia_potencial;pct_economia_sobre_gasto
+demo;11.222.333/0001-81;TechNova Hardware Ltda;hardware;10;317750,26;31775,03;2026-01-06;2026-09-02;2;37318,06;11,74
+demo;22.333.444/0001-92;NuvemSul Cloud Services S.A.;nuvem;8;165217,71;20652,21;2026-01-22;2026-07-08;2;18720,94;11,33
+demo;33.444.555/0001-03;RotaExpress Logística Ltda;logistica;8;140782,48;17597,81;2026-01-18;2026-08-13;2;4367,72;3,1
+demo;44.555.666/0001-14;PredialFix Manutenção e Serviços Ltda;manutencao;9;87639,89;9737,77;2026-01-06;2026-08-22;2;9653,4;11,01
+demo;55.666.777/0001-25;ConectaTel Telecomunicações S.A.;telecom;6;58457,69;9742,95;2026-01-15;2026-06-06;1;3033,45;5,19
+demo;66.777.888/0001-36;SoftLic Licenciamento de Software Ltda;software;7;123140,36;17591,48;2026-01-11;2026-06-08;2;18138,97;14,73
+demo;77.888.999/0001-47;DataGuard Backup e Segurança Ltda;seguranca;6;104690,06;17448,34;2026-01-10;2026-06-06;1;6637,85;6,34
+demo;88.111.222/0001-58;Alfa Soluções Corporativas ME;software;1;12000,0;12000,0;2026-09-04;2026-09-04;0;0,0;0,0
+demo;88.222.333/0001-69;Multi Distribuidora Ltda;hardware;1;10110,0;10110,0;2026-09-08;2026-09-08;0;0,0;0,0
+demo;88.333.444/0001-70;Expresso Veloz Transportes ME;logistica;1;1740,0;1740,0;2026-09-10;2026-09-10;0;0,0;0,0
+demo;88.444.555/0001-81;Eletro Reparos Industriais Ltda;manutencao;1;3980,0;3980,0;2026-09-15;2026-09-15;0;0,0;0,0
+demo;88.555.666/0001-92;Grupo Horizonte Serviços Ltda;outros;1;7750,0;7750,0;2026-09-18;2026-09-18;0;0,0;0,0

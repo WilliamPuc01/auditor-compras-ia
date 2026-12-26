@@ -1,0 +1,243 @@
+{
+  "seed": 42,
+  "csv_file": "invoices.csv",
+  "csv_invoices": 50,
+  "csv_items": 140,
+  "suppliers": [
+    {
+      "name": "TechNova Hardware Ltda",
+      "tax_id": "11.222.333/0001-81",
+      "category": "hardware"
+    },
+    {
+      "name": "NuvemSul Cloud Services S.A.",
+      "tax_id": "22.333.444/0001-92",
+      "category": "nuvem"
+    },
+    {
+      "name": "RotaExpress Logística Ltda",
+      "tax_id": "33.444.555/0001-03",
+      "category": "logistica"
+    },
+    {
+      "name": "PredialFix Manutenção e Serviços Ltda",
+      "tax_id": "44.555.666/0001-14",
+      "category": "manutencao"
+    },
+    {
+      "name": "ConectaTel Telecomunicações S.A.",
+      "tax_id": "55.666.777/0001-25",
+      "category": "telecom"
+    },
+    {
+      "name": "SoftLic Licenciamento de Software Ltda",
+      "tax_id": "66.777.888/0001-36",
+      "category": "software"
+    },
+    {
+      "name": "DataGuard Backup e Segurança Ltda",
+      "tax_id": "77.888.999/0001-47",
+      "category": "seguranca"
+    }
+  ],
+  "rules": {
+    "duplicate_charge": "mesmo fornecedor + mesmo valor total em janela de até 7 dias",
+    "price_increase": "preço unitário > 20% acima da média histórica do item no fornecedor",
+    "total_mismatch": "soma dos itens diferente do total da fatura (tolerância R$ 0,01)"
+  },
+  "expected_alert_counts": {
+    "duplicate_charge": 4,
+    "price_increase": 5,
+    "total_mismatch": 3
+  },
+  "anomalies": [
+    {
+      "type": "price_increase",
+      "invoice_number": "TNV-2026-0005",
+      "supplier": "TechNova Hardware Ltda",
+      "item_description": "Notebook corporativo 14 pol. i7 16GB",
+      "list_price": "6890.00",
+      "charged_unit_price": "8957.00",
+      "increase_vs_list_price": "30%"
+    },
+    {
+      "type": "price_increase",
+      "invoice_number": "NSC-2026-0006",
+      "supplier": "NuvemSul Cloud Services S.A.",
+      "item_description": "Instâncias de computação (vCPU-hora)",
+      "list_price": "0.4200",
+      "charged_unit_price": "0.5670",
+      "increase_vs_list_price": "35%"
+    },
+    {
+      "type": "price_increase",
+      "invoice_number": "REX-2026-0004",
+      "supplier": "RotaExpress Logística Ltda",
+      "item_description": "Frete rodoviário FTL SP-RJ",
+      "list_price": "3850.00",
+      "charged_unit_price": "5467.00",
+      "increase_vs_list_price": "42%"
+    },
+    {
+      "type": "price_increase",
+      "invoice_number": "CTL-2026-0005",
+      "supplier": "ConectaTel Telecomunicações S.A.",
+      "item_description": "Link dedicado 1 Gbps",
+      "list_price": "5400.00",
+      "charged_unit_price": "8370.00",
+      "increase_vs_list_price": "55%"
+    },
+    {
+      "type": "price_increase",
+      "invoice_number": "DGB-2026-0006",
+      "supplier": "DataGuard Backup e Segurança Ltda",
+      "item_description": "Backup gerenciado (TB-mês)",
+      "list_price": "380.00",
+      "charged_unit_price": "665.00",
+      "increase_vs_list_price": "75%"
+    },
+    {
+      "type": "total_mismatch",
+      "invoice_number": "REX-2026-0006",
+      "supplier": "RotaExpress Logística Ltda",
+      "invoice_total": "21787.50",
+      "items_total": "20537.50",
+      "difference": "1250.00"
+    },
+    {
+      "type": "total_mismatch",
+      "invoice_number": "PFX-2026-0006",
+      "supplier": "PredialFix Manutenção e Serviços Ltda",
+      "invoice_total": "8995.53",
+      "items_total": "8515.53",
+      "difference": "480.00"
+    },
+    {
+      "type": "total_mismatch",
+      "invoice_number": "SFL-2026-0005",
+      "supplier": "SoftLic Licenciamento de Software Ltda",
+      "invoice_total": "16951.90",
+      "items_total": "17047.40",
+      "difference": "-95.50"
+    },
+    {
+      "type": "duplicate_charge",
+      "invoice_number": "TNV-2026-0901",
+      "duplicate_of": "TNV-2026-0003",
+      "supplier": "TechNova Hardware Ltda",
+      "amount": "32982.04",
+      "days_apart": 1
+    },
+    {
+      "type": "duplicate_charge",
+      "invoice_number": "PFX-2026-0902",
+      "duplicate_of": "PFX-2026-0004",
+      "supplier": "PredialFix Manutenção e Serviços Ltda",
+      "amount": "9173.40",
+      "days_apart": 4
+    },
+    {
+      "type": "duplicate_charge",
+      "invoice_number": "SFL-2026-0903",
+      "duplicate_of": "SFL-2026-0002",
+      "supplier": "SoftLic Licenciamento de Software Ltda",
+      "amount": "18138.97",
+      "days_apart": 2
+    },
+    {
+      "type": "duplicate_charge",
+      "invoice_number": "NSC-2026-0904",
+      "duplicate_of": "NSC-2026-0002",
+      "supplier": "NuvemSul Cloud Services S.A.",
+      "amount": "15972.57",
+      "days_apart": 6
+    }
+  ],
+  "pdf_invoices": [
+    {
+      "file": "pdfs/fatura_TNV-2026-0008.pdf",
+      "invoice_number": "TNV-2026-0008",
+      "supplier_name": "TechNova Hardware Ltda",
+      "supplier_tax_id": "11.222.333/0001-81",
+      "issue_date": "2026-08-15",
+      "total_amount": "46223.68",
+      "items_count": 4
+    },
+    {
+      "file": "pdfs/fatura_REX-2026-0008.pdf",
+      "invoice_number": "REX-2026-0008",
+      "supplier_name": "RotaExpress Logística Ltda",
+      "supplier_tax_id": "33.444.555/0001-03",
+      "issue_date": "2026-08-13",
+      "total_amount": "13825.62",
+      "items_count": 3
+    },
+    {
+      "file": "pdfs/fatura_PFX-2026-0008.pdf",
+      "invoice_number": "PFX-2026-0008",
+      "supplier_name": "PredialFix Manutenção e Serviços Ltda",
+      "supplier_tax_id": "44.555.666/0001-14",
+      "issue_date": "2026-08-22",
+      "total_amount": "10040.27",
+      "items_count": 3
+    }
+  ],
+  "ambiguous_csv_file": "invoices_ambiguas.csv",
+  "ambiguous_invoices": [
+    {
+      "invoice_number": "TNV-2026-0100",
+      "supplier_name": "TechNova Hardware Ltda",
+      "declared_category": "",
+      "total_amount": "3780.00",
+      "expected_resolution_without_api_key": "sql_supplier_history",
+      "expected_category": "hardware",
+      "expected_needs_human_review": false
+    },
+    {
+      "invoice_number": "ALF-2026-0001",
+      "supplier_name": "Alfa Soluções Corporativas ME",
+      "declared_category": "diversos",
+      "total_amount": "12000.00",
+      "expected_resolution_without_api_key": "fallback_rules",
+      "expected_category": "software",
+      "expected_needs_human_review": false
+    },
+    {
+      "invoice_number": "MLT-2026-0001",
+      "supplier_name": "Multi Distribuidora Ltda",
+      "declared_category": "",
+      "total_amount": "10110.00",
+      "expected_resolution_without_api_key": "fallback_rules",
+      "expected_category": "hardware",
+      "expected_needs_human_review": false
+    },
+    {
+      "invoice_number": "EXV-2026-0001",
+      "supplier_name": "Expresso Veloz Transportes ME",
+      "declared_category": "outros",
+      "total_amount": "1740.00",
+      "expected_resolution_without_api_key": "fallback_rules",
+      "expected_category": "logistica",
+      "expected_needs_human_review": false
+    },
+    {
+      "invoice_number": "ELR-2026-0001",
+      "supplier_name": "Eletro Reparos Industriais Ltda",
+      "declared_category": "",
+      "total_amount": "3980.00",
+      "expected_resolution_without_api_key": "fallback_rules",
+      "expected_category": "manutencao",
+      "expected_needs_human_review": false
+    },
+    {
+      "invoice_number": "GHZ-2026-0001",
+      "supplier_name": "Grupo Horizonte Serviços Ltda",
+      "declared_category": "",
+      "total_amount": "7750.00",
+      "expected_resolution_without_api_key": "fallback_rules",
+      "expected_category": "outros",
+      "expected_needs_human_review": true
+    }
+  ],
+  "notes": "As faturas em PDF e as de invoices_ambiguas.csv não contêm anomalias; ingeri-las não altera a contagem de alertas. invoices_ambiguas.csv chega sem categoria (ou com 'diversos'/'outros') e exercita a camada de IA/fallback."
+}

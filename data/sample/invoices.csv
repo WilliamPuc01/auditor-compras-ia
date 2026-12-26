@@ -1,0 +1,141 @@
+invoice_number,supplier_name,supplier_tax_id,category,issue_date,currency,invoice_total,line_number,item_description,quantity,unit_price,line_total
+PFX-2026-0001,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-01-06,BRL,8688.88,1,Contrato de manutenção preventiva HVAC,1,7215.8400,7215.84
+PFX-2026-0001,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-01-06,BRL,8688.88,2,Troca de filtros HVAC,8,184.1300,1473.04
+TNV-2026-0001,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-01-06,BRL,29196.46,1,Notebook corporativo 14 pol. i7 16GB,4,6784.5800,27138.32
+TNV-2026-0001,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-01-06,BRL,29196.46,2,Kit teclado e mouse sem fio,7,294.0200,2058.14
+DGB-2026-0001,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-01-10,BRL,9817.73,1,Backup gerenciado (TB-mês),23,375.5500,8637.65
+DGB-2026-0001,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-01-10,BRL,9817.73,2,Teste de restauração,1,1180.0800,1180.08
+SFL-2026-0001,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-01-11,BRL,16759.05,1,Licença suíte de produtividade (usuário/mês),185,54.4400,10071.40
+SFL-2026-0001,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-01-11,BRL,16759.05,2,Licença antivírus endpoint (usuário/mês),233,18.2500,4252.25
+SFL-2026-0001,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-01-11,BRL,16759.05,3,Licença CAD profissional (usuário/mês),3,811.8000,2435.40
+CTL-2026-0001,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-01-15,BRL,11847.64,1,Link dedicado 1 Gbps,1,5438.8800,5438.88
+CTL-2026-0001,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-01-15,BRL,11847.64,2,Linhas móveis corporativas,106,60.4600,6408.76
+REX-2026-0001,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-01-18,BRL,20669.06,1,Frete rodoviário FTL SP-RJ,4,3937.4000,15749.60
+REX-2026-0001,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-01-18,BRL,20669.06,2,Armazenagem pallet/mês,119,41.3400,4919.46
+NSC-2026-0001,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-01-22,BRL,23378.79,1,Instâncias de computação (vCPU-hora),21786,0.4170,9084.76
+NSC-2026-0001,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-01-22,BRL,23378.79,2,Armazenamento em bloco (GB-mês),11790,0.6555,7728.35
+NSC-2026-0001,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-01-22,BRL,23378.79,3,Transferência de dados de saída (GB),5281,0.3736,1972.98
+NSC-2026-0001,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-01-22,BRL,23378.79,4,Suporte Enterprise mensal,1,4592.7000,4592.70
+NSC-2026-0002,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-02-04,BRL,15972.57,1,Instâncias de computação (vCPU-hora),24594,0.4153,10213.89
+NSC-2026-0002,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-02-04,BRL,15972.57,2,Armazenamento em bloco (GB-mês),9096,0.6331,5758.68
+SFL-2026-0002,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-02-07,BRL,18138.97,1,Licença suíte de produtividade (usuário/mês),215,54.6600,11751.90
+SFL-2026-0002,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-02-07,BRL,18138.97,2,Licença antivírus endpoint (usuário/mês),215,17.9600,3861.40
+SFL-2026-0002,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-02-07,BRL,18138.97,3,Licença CAD profissional (usuário/mês),3,841.8900,2525.67
+DGB-2026-0002,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-02-09,BRL,18347.90,1,Backup gerenciado (TB-mês),19,390.6400,7422.16
+DGB-2026-0002,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-02-09,BRL,18347.90,2,Monitoramento SOC 24x7,1,9712.7800,9712.78
+DGB-2026-0002,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-02-09,BRL,18347.90,3,Teste de restauração,1,1212.9600,1212.96
+SFL-2026-0903,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-02-09,BRL,18138.97,1,Licença suíte de produtividade (usuário/mês),215,54.6600,11751.90
+SFL-2026-0903,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-02-09,BRL,18138.97,2,Licença antivírus endpoint (usuário/mês),215,17.9600,3861.40
+SFL-2026-0903,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-02-09,BRL,18138.97,3,Licença CAD profissional (usuário/mês),3,841.8900,2525.67
+NSC-2026-0904,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-02-10,BRL,15972.57,1,Instâncias de computação (vCPU-hora),24594,0.4153,10213.89
+NSC-2026-0904,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-02-10,BRL,15972.57,2,Armazenamento em bloco (GB-mês),9096,0.6331,5758.68
+REX-2026-0002,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-02-10,BRL,15798.48,1,Frete rodoviário FTL SP-RJ,2,3960.5000,7921.00
+REX-2026-0002,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-02-10,BRL,15798.48,2,Armazenagem pallet/mês,148,42.6700,6315.16
+REX-2026-0002,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-02-10,BRL,15798.48,3,Seguro de carga ad valorem,1,615.8600,615.86
+REX-2026-0002,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-02-10,BRL,15798.48,4,Coleta urgente,2,473.2300,946.46
+PFX-2026-0002,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-02-11,BRL,12221.13,1,Contrato de manutenção preventiva HVAC,1,7333.2000,7333.20
+PFX-2026-0002,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-02-11,BRL,12221.13,2,Troca de filtros HVAC,19,185.5600,3525.64
+PFX-2026-0002,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-02-11,BRL,12221.13,3,Manutenção de nobreak 20kVA,1,1362.2900,1362.29
+TNV-2026-0002,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-02-20,BRL,35191.95,1,Notebook corporativo 14 pol. i7 16GB,5,6696.3900,33481.95
+TNV-2026-0002,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-02-20,BRL,35191.95,2,Kit teclado e mouse sem fio,6,285.0000,1710.00
+CTL-2026-0002,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-02-21,BRL,12357.78,1,Link dedicado 1 Gbps,1,5315.2200,5315.22
+CTL-2026-0002,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-02-21,BRL,12357.78,2,Linhas móveis corporativas,105,58.5800,6150.90
+CTL-2026-0002,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-02-21,BRL,12357.78,3,Pacote de dados adicional 50GB,6,148.6100,891.66
+CTL-2026-0003,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-03-05,BRL,6007.06,1,Link dedicado 1 Gbps,1,5261.7600,5261.76
+CTL-2026-0003,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-03-05,BRL,6007.06,2,Pacote de dados adicional 50GB,5,149.0600,745.30
+SFL-2026-0003,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-03-07,BRL,16564.67,1,Licença suíte de produtividade (usuário/mês),217,54.1700,11754.89
+SFL-2026-0003,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-03-07,BRL,16564.67,2,Licença CAD profissional (usuário/mês),6,801.6300,4809.78
+TNV-2026-0003,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-19,BRL,32982.04,1,Notebook corporativo 14 pol. i7 16GB,3,6869.3300,20607.99
+TNV-2026-0003,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-19,BRL,32982.04,2,Monitor 27 pol. QHD,4,1925.1500,7700.60
+TNV-2026-0003,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-19,BRL,32982.04,3,Dock station USB-C,2,1310.0000,2620.00
+TNV-2026-0003,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-19,BRL,32982.04,4,Kit teclado e mouse sem fio,7,293.3500,2053.45
+DGB-2026-0003,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-03-20,BRL,18916.12,1,Backup gerenciado (TB-mês),22,372.6700,8198.74
+DGB-2026-0003,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-03-20,BRL,18916.12,2,Monitoramento SOC 24x7,1,9528.5400,9528.54
+DGB-2026-0003,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-03-20,BRL,18916.12,3,Teste de restauração,1,1188.8400,1188.84
+PFX-2026-0003,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-03-20,BRL,9458.40,1,Contrato de manutenção preventiva HVAC,1,7056.0000,7056.00
+PFX-2026-0003,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-03-20,BRL,9458.40,2,Troca de filtros HVAC,13,184.8000,2402.40
+TNV-2026-0901,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-20,BRL,32982.04,1,Notebook corporativo 14 pol. i7 16GB,3,6869.3300,20607.99
+TNV-2026-0901,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-20,BRL,32982.04,2,Monitor 27 pol. QHD,4,1925.1500,7700.60
+TNV-2026-0901,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-20,BRL,32982.04,3,Dock station USB-C,2,1310.0000,2620.00
+TNV-2026-0901,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-03-20,BRL,32982.04,4,Kit teclado e mouse sem fio,7,293.3500,2053.45
+NSC-2026-0003,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-03-21,BRL,22106.73,1,Instâncias de computação (vCPU-hora),21241,0.4297,9127.26
+NSC-2026-0003,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-03-21,BRL,22106.73,2,Armazenamento em bloco (GB-mês),10633,0.6484,6894.44
+NSC-2026-0003,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-03-21,BRL,22106.73,3,Transferência de dados de saída (GB),4084,0.3718,1518.43
+NSC-2026-0003,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-03-21,BRL,22106.73,4,Suporte Enterprise mensal,1,4566.6000,4566.60
+REX-2026-0003,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-03-22,BRL,22496.16,1,Frete rodoviário FTL SP-RJ,4,3826.5200,15306.08
+REX-2026-0003,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-03-22,BRL,22496.16,2,Armazenagem pallet/mês,127,41.8400,5313.68
+REX-2026-0003,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-03-22,BRL,22496.16,3,Coleta urgente,4,469.1000,1876.40
+CTL-2026-0004,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-04-07,BRL,12829.14,1,Link dedicado 1 Gbps,1,5330.3400,5330.34
+CTL-2026-0004,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-04-07,BRL,12829.14,2,Linhas móveis corporativas,108,61.1000,6598.80
+CTL-2026-0004,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-04-07,BRL,12829.14,3,Pacote de dados adicional 50GB,6,150.0000,900.00
+REX-2026-0004,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-04-10,BRL,11547.23,1,Frete rodoviário FTL SP-RJ,2,5467.0000,10934.00
+REX-2026-0004,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-04-10,BRL,11547.23,2,Seguro de carga ad valorem,1,613.2300,613.23
+SFL-2026-0004,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-04-12,BRL,19604.93,1,Licença suíte de produtividade (usuário/mês),193,54.5900,10535.87
+SFL-2026-0004,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-04-12,BRL,19604.93,2,Licença antivírus endpoint (usuário/mês),222,18.0600,4009.32
+SFL-2026-0004,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-04-12,BRL,19604.93,3,Licença CAD profissional (usuário/mês),6,843.2900,5059.74
+DGB-2026-0004,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-04-13,BRL,21193.05,1,Backup gerenciado (TB-mês),27,372.9300,10069.11
+DGB-2026-0004,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-04-13,BRL,21193.05,2,Monitoramento SOC 24x7,1,9922.5000,9922.50
+DGB-2026-0004,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-04-13,BRL,21193.05,3,Teste de restauração,1,1201.4400,1201.44
+TNV-2026-0004,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-04-13,BRL,39039.62,1,Notebook corporativo 14 pol. i7 16GB,4,6725.3300,26901.32
+TNV-2026-0004,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-04-13,BRL,39039.62,2,Monitor 27 pol. QHD,5,1844.2600,9221.30
+TNV-2026-0004,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-04-13,BRL,39039.62,3,Kit teclado e mouse sem fio,10,291.7000,2917.00
+PFX-2026-0004,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-04-15,BRL,9173.40,1,Contrato de manutenção preventiva HVAC,1,6984.7200,6984.72
+PFX-2026-0004,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-04-15,BRL,9173.40,2,Troca de filtros HVAC,12,182.3900,2188.68
+NSC-2026-0004,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-04-16,BRL,20567.20,1,Instâncias de computação (vCPU-hora),19133,0.4203,8041.60
+NSC-2026-0004,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-04-16,BRL,20567.20,2,Armazenamento em bloco (GB-mês),8372,0.6599,5524.68
+NSC-2026-0004,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-04-16,BRL,20567.20,3,Transferência de dados de saída (GB),6527,0.3711,2422.17
+NSC-2026-0004,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-04-16,BRL,20567.20,4,Suporte Enterprise mensal,1,4578.7500,4578.75
+PFX-2026-0902,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-04-19,BRL,9173.40,1,Contrato de manutenção preventiva HVAC,1,6984.7200,6984.72
+PFX-2026-0902,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-04-19,BRL,9173.40,2,Troca de filtros HVAC,12,182.3900,2188.68
+REX-2026-0005,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-05-03,BRL,8064.87,1,Frete rodoviário FTL SP-RJ,2,3787.2500,7574.50
+REX-2026-0005,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-05-03,BRL,8064.87,2,Coleta urgente,1,490.3700,490.37
+TNV-2026-0005,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-05-04,BRL,40026.06,1,Notebook corporativo 14 pol. i7 16GB,2,8957.0000,17914.00
+TNV-2026-0005,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-05-04,BRL,40026.06,2,Monitor 27 pol. QHD,8,1904.5500,15236.40
+TNV-2026-0005,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-05-04,BRL,40026.06,3,Dock station USB-C,4,1295.9300,5183.72
+TNV-2026-0005,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-05-04,BRL,40026.06,4,Kit teclado e mouse sem fio,6,281.9900,1691.94
+SFL-2026-0005,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-05-07,BRL,16951.90,1,Licença suíte de produtividade (usuário/mês),231,55.0000,12705.00
+SFL-2026-0005,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-05-07,BRL,16951.90,2,Licença antivírus endpoint (usuário/mês),236,18.4000,4342.40
+NSC-2026-0005,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-05-16,BRL,22998.82,1,Instâncias de computação (vCPU-hora),22881,0.4325,9896.03
+NSC-2026-0005,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-05-16,BRL,22998.82,2,Armazenamento em bloco (GB-mês),10167,0.6403,6509.93
+NSC-2026-0005,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-05-16,BRL,22998.82,3,Transferência de dados de saída (GB),5266,0.3882,2044.26
+NSC-2026-0005,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-05-16,BRL,22998.82,4,Suporte Enterprise mensal,1,4548.6000,4548.60
+PFX-2026-0005,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-05-17,BRL,9623.68,1,Contrato de manutenção preventiva HVAC,1,7066.0800,7066.08
+PFX-2026-0005,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-05-17,BRL,9623.68,2,Atendimento corretivo (hora técnica),7,169.6400,1187.48
+PFX-2026-0005,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-05-17,BRL,9623.68,3,Manutenção de nobreak 20kVA,1,1370.1200,1370.12
+CTL-2026-0005,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-05-19,BRL,8957.60,1,Link dedicado 1 Gbps,1,8370.0000,8370.00
+CTL-2026-0005,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-05-19,BRL,8957.60,2,Pacote de dados adicional 50GB,4,146.9000,587.60
+DGB-2026-0005,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-05-20,BRL,10093.68,1,Backup gerenciado (TB-mês),24,370.2000,8884.80
+DGB-2026-0005,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-05-20,BRL,10093.68,2,Teste de restauração,1,1208.8800,1208.88
+PFX-2026-0006,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-06-04,BRL,8995.53,1,Contrato de manutenção preventiva HVAC,1,7201.4400,7201.44
+PFX-2026-0006,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-06-04,BRL,8995.53,2,Manutenção de nobreak 20kVA,1,1314.0900,1314.09
+REX-2026-0006,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-06-05,BRL,21787.50,1,Frete rodoviário FTL SP-RJ,3,3859.2400,11577.72
+REX-2026-0006,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-06-05,BRL,21787.50,2,Armazenagem pallet/mês,153,42.1900,6455.07
+REX-2026-0006,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-06-05,BRL,21787.50,3,Seguro de carga ad valorem,1,620.4300,620.43
+REX-2026-0006,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-06-05,BRL,21787.50,4,Coleta urgente,4,471.0700,1884.28
+CTL-2026-0006,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-06-06,BRL,6458.47,1,Link dedicado 1 Gbps,1,5434.0200,5434.02
+CTL-2026-0006,ConectaTel Telecomunicações S.A.,55.666.777/0001-25,telecom,2026-06-06,BRL,6458.47,2,Pacote de dados adicional 50GB,7,146.3500,1024.45
+DGB-2026-0006,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-06-06,BRL,26321.58,1,Backup gerenciado (TB-mês),23,665.0000,15295.00
+DGB-2026-0006,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-06-06,BRL,26321.58,2,Monitoramento SOC 24x7,1,9832.3400,9832.34
+DGB-2026-0006,DataGuard Backup e Segurança Ltda,77.888.999/0001-47,seguranca,2026-06-06,BRL,26321.58,3,Teste de restauração,1,1194.2400,1194.24
+NSC-2026-0006,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-06-06,BRL,23615.51,1,Instâncias de computação (vCPU-hora),18913,0.5670,10723.67
+NSC-2026-0006,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-06-06,BRL,23615.51,2,Armazenamento em bloco (GB-mês),8647,0.6482,5604.99
+NSC-2026-0006,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-06-06,BRL,23615.51,3,Transferência de dados de saída (GB),6906,0.3851,2659.50
+NSC-2026-0006,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-06-06,BRL,23615.51,4,Suporte Enterprise mensal,1,4627.3500,4627.35
+SFL-2026-0006,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-06-08,BRL,16981.87,1,Licença suíte de produtividade (usuário/mês),197,52.9000,10421.30
+SFL-2026-0006,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-06-08,BRL,16981.87,2,Licença antivírus endpoint (usuário/mês),224,18.0700,4047.68
+SFL-2026-0006,SoftLic Licenciamento de Software Ltda,66.777.888/0001-36,software,2026-06-08,BRL,16981.87,3,Licença CAD profissional (usuário/mês),3,837.6300,2512.89
+TNV-2026-0006,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-06-10,BRL,26047.73,1,Notebook corporativo 14 pol. i7 16GB,2,6840.3900,13680.78
+TNV-2026-0006,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-06-10,BRL,26047.73,2,Monitor 27 pol. QHD,5,1905.3100,9526.55
+TNV-2026-0006,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-06-10,BRL,26047.73,3,Kit teclado e mouse sem fio,10,284.0400,2840.40
+REX-2026-0007,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-07-06,BRL,26593.56,1,Frete rodoviário FTL SP-RJ,5,3842.3000,19211.50
+REX-2026-0007,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-07-06,BRL,26593.56,2,Armazenagem pallet/mês,86,42.4400,3649.84
+REX-2026-0007,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-07-06,BRL,26593.56,3,Seguro de carga ad valorem,3,595.3000,1785.90
+REX-2026-0007,RotaExpress Logística Ltda,33.444.555/0001-03,logistica,2026-07-06,BRL,26593.56,4,Coleta urgente,4,486.5800,1946.32
+NSC-2026-0007,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-07-08,BRL,20605.52,1,Instâncias de computação (vCPU-hora),19252,0.4168,8024.23
+NSC-2026-0007,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-07-08,BRL,20605.52,2,Armazenamento em bloco (GB-mês),8661,0.6516,5643.51
+NSC-2026-0007,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-07-08,BRL,20605.52,3,Transferência de dados de saída (GB),6189,0.3896,2411.23
+NSC-2026-0007,NuvemSul Cloud Services S.A.,22.333.444/0001-92,nuvem,2026-07-08,BRL,20605.52,4,Suporte Enterprise mensal,1,4526.5500,4526.55
+TNV-2026-0007,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-07-14,BRL,32280.68,1,Notebook corporativo 14 pol. i7 16GB,4,6973.3700,27893.48
+TNV-2026-0007,TechNova Hardware Ltda,11.222.333/0001-81,hardware,2026-07-14,BRL,32280.68,2,Kit teclado e mouse sem fio,15,292.4800,4387.20
+PFX-2026-0007,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-07-19,BRL,10265.20,1,Contrato de manutenção preventiva HVAC,1,7241.0400,7241.04
+PFX-2026-0007,PredialFix Manutenção e Serviços Ltda,44.555.666/0001-14,manutencao,2026-07-19,BRL,10265.20,2,Troca de filtros HVAC,16,189.0100,3024.16

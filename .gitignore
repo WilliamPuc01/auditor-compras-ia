@@ -1,0 +1,28 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Bancos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Segredos
+.env
+
+# Logs locais
+*.log
+
+# IDE / SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

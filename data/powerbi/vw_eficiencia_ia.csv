@@ -1,0 +1,2 @@
+﻿organization_id;total_faturas;resolvidas_sql;resolvidas_ia_llm;resolvidas_fallback;pendentes;revisao_humana;pct_resolvido_sql;pct_resolvido_ia_llm;pct_resolvido_fallback;pct_pendente;execucoes_ia;chamadas_llm;execucoes_com_fallback;pct_fallback;prompt_tokens;completion_tokens;latencia_media_ms;latencia_media_llm_ms
+demo;59;54;0;5;0;1;91,53;0,0;8,47;0,0;5;0;5;100,0;0;0;1,2;0,0

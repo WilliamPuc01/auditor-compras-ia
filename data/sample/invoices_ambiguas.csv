@@ -1,0 +1,10 @@
+invoice_number,supplier_name,supplier_tax_id,category,issue_date,currency,invoice_total,line_number,item_description,quantity,unit_price,line_total
+TNV-2026-0100,TechNova Hardware Ltda,11.222.333/0001-81,,2026-09-02,BRL,3780.00,1,Monitor 27 pol. QHD,2,1890.0000,3780.00
+ALF-2026-0001,Alfa Soluções Corporativas ME,88.111.222/0001-58,diversos,2026-09-04,BRL,12000.00,1,Licença anual software de gestão ERP (usuário),10,1200.0000,12000.00
+MLT-2026-0001,Multi Distribuidora Ltda,88.222.333/0001-69,,2026-09-08,BRL,10110.00,1,Switch 24 portas gerenciável,3,2450.0000,7350.00
+MLT-2026-0001,Multi Distribuidora Ltda,88.222.333/0001-69,,2026-09-08,BRL,10110.00,2,Cabo de rede Cat6 caixa 305m,4,690.0000,2760.00
+EXV-2026-0001,Expresso Veloz Transportes ME,88.333.444/0001-70,outros,2026-09-10,BRL,1740.00,1,Frete expresso de documentos,12,85.0000,1020.00
+EXV-2026-0001,Expresso Veloz Transportes ME,88.333.444/0001-70,outros,2026-09-10,BRL,1740.00,2,Coleta urgente de malotes,6,120.0000,720.00
+ELR-2026-0001,Eletro Reparos Industriais Ltda,88.444.555/0001-81,,2026-09-15,BRL,3980.00,1,Manutenção elétrica corretiva do quadro geral,1,3980.0000,3980.00
+GHZ-2026-0001,Grupo Horizonte Serviços Ltda,88.555.666/0001-92,,2026-09-18,BRL,7750.00,1,Serviços diversos conforme contrato,1,7400.0000,7400.00
+GHZ-2026-0001,Grupo Horizonte Serviços Ltda,88.555.666/0001-92,,2026-09-18,BRL,7750.00,2,Taxa administrativa,1,350.0000,350.00
